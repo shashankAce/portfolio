@@ -1,75 +1,205 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-
-  <title>Cocos Creator | shashank</title>
-
-  <meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1, minimum-scale=1,maximum-scale=1"/>
-  <meta name="apple-mobile-web-app-capable" content="yes"/>
-  <meta name="full-screen" content="yes"/>
-  <meta name="screen-orientation" content="portrait"/>
-  <meta name="x5-fullscreen" content="true"/>
-  <meta name="360-fullscreen" content="true"/>
-  
-  <meta name="renderer" content="webkit"/>
-  <meta name="force-rendering" content="webkit"/>
-  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
-
-  <link rel="stylesheet" type="text/css" href="style-desktop.81ede.css"/>
-  <link rel="icon" href="favicon.8de18.ico"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shashank Chaurasia · Game Developer</title>
+  <meta name="description" content="Game developer in New Delhi with 12 years of experience. Play 7 of his browser games, from racing to word puzzles.">
+  <meta property="og:title" content="Shashank Chaurasia · Game Developer">
+  <meta property="og:description" content="12 years building 2D, 3D and multiplayer games. Play 7 of them in your browser.">
+  <meta property="og:image" content="https://shashankace.github.io/portfolio/images/paper-fox.webp">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a0b14">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1 class="header">shashank</h1>
+  <a class="skip" href="#main">Skip to content</a>
 
-<div id="GameDiv" style="width:960px; height: 540px;">
-  <canvas id="GameCanvas" width="960" height="540"></canvas>
-  <div id="splash">
-    <div class="progress-bar stripes">
-      <span style="width: 0%"></span>
-    </div>
-  </div>
-</div>
+  <header class="nav">
+    <a class="logo" href="#top">SC<span>.</span></a>
+    <button class="menu" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav>
+      <a href="#work">Games</a>
+      <a href="#product">Mini Game Kit</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="pill">Hire me</a>
+    </nav>
+  </header>
 
-<p class="footer">Made with <a href="https://www.cocos.com/products#CocosCreator" title="cocos creator">Cocos Creator</a></p>
+  <main id="main">
+    <section class="hero" id="top">
+      <canvas id="arena" aria-hidden="true"></canvas>
+      <div class="wrap hero-content">
+        <p class="status"><i></i> Open to new opportunities</p>
+        <h1>Shashank<br><span class="grad">Chaurasia</span></h1>
+        <p class="role">Game Developer · Engine Builder · Multiplayer</p>
+        <p class="lead">I've spent 12 years building 2D, 3D and multiplayer games, and the engines and tools behind them. The games below open right in your browser.</p>
+        <div class="actions">
+          <a class="btn primary" href="#work">Play my games</a>
+          <a class="btn" href="Shashank_CV_2026.pdf" download>Download CV</a>
+        </div>
+        <p class="hint">Tip: click anywhere on the background.</p>
+      </div>
+    </section>
 
-<script src="src/settings.04711.js" charset="utf-8"></script>
-<script src="main.3f8ca.js" charset="utf-8"></script>
+    <section class="wrap stats reveal" aria-label="Highlights">
+      <div><b>12</b><span>years building games</span></div>
+      <div><b>5</b><span>companies</span></div>
+      <div><b>7</b><span>games to play here</span></div>
+      <div><b>2D+3D</b><span>custom HTML5 engine</span></div>
+    </section>
 
-<script type="text/javascript">
-(function () {
-    // open web debugger console
-    if (typeof VConsole !== 'undefined') {
-        window.vConsole = new VConsole();
-    }
+    <section class="wrap section reveal">
+      <p class="eyebrow">What I bring</p>
+      <h2>From engine internals to live games</h2>
+      <div class="grid three">
+        <article class="card pillar">
+          <div class="ico">⚙️</div>
+          <h3>Custom game engine</h3>
+          <p>Architected a 2D/3D HTML5 engine tuned for ultra-fast load times, mini-games and ultra-lightweight playable ads.</p>
+        </article>
+        <article class="card pillar">
+          <div class="ico">🌐</div>
+          <h3>Real-time multiplayer</h3>
+          <p>Game servers and socket integration with Colyseus and SmartFox2X, including porting a single-player game to multiplayer.</p>
+        </article>
+        <article class="card pillar">
+          <div class="ico">✨</div>
+          <h3>AI-accelerated pipeline</h3>
+          <p>An end-to-end AI-assisted workflow for code and assets that cuts prototyping and production time.</p>
+        </article>
+      </div>
+    </section>
 
-    var debug = window._CCSettings.debug;
-    var splash = document.getElementById('splash');
-    splash.style.display = 'block';
+    <section class="wrap section" id="work">
+      <p class="eyebrow">Selected work</p>
+      <h2>Play them now</h2>
+      <div class="filters" role="group" aria-label="Filter games">
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="arcade" aria-pressed="false">Arcade</button>
+        <button data-filter="racing" aria-pressed="false">Racing</button>
+        <button data-filter="simulation" aria-pressed="false">Simulation</button>
+        <button data-filter="puzzle" aria-pressed="false">Puzzle</button>
+      </div>
+      <div class="grid games" id="games"></div>
+      <p class="earlier"><b>Earlier work for studios:</b> PushPush 3D and Original War (both with Colyseus game servers), Khelplay Rummy, Monopoly, Ludo, Animal Tower, WinCity, and slot games for NagaGames.</p>
+    </section>
 
-    function loadScript (moduleName, cb) {
-      function scriptLoaded () {
-          document.body.removeChild(domScript);
-          domScript.removeEventListener('load', scriptLoaded, false);
-          cb && cb();
-      };
-      var domScript = document.createElement('script');
-      domScript.async = true;
-      domScript.src = moduleName;
-      domScript.addEventListener('load', scriptLoaded, false);
-      document.body.appendChild(domScript);
-    }
+    <section class="wrap section reveal" id="product">
+      <div class="card product">
+        <div>
+          <p class="eyebrow">My own product</p>
+          <h2>Mini Game Kit</h2>
+          <p>A kit for making playable ads, mini games and web games together with an AI assistant. You describe the game, watch it change in a live preview, and build it for the ad network you need. Four of the games above were made with it.</p>
+          <div class="actions">
+            <a class="btn primary" href="kit.html">Learn more or try it</a>
+            <a class="btn" href="https://github.com/shashankAce/mini-game-kit" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <ul>
+          <li><b>19 ready game types</b> From match-3 and quizzes to 3D diners and side scrollers.</li>
+          <li><b>My own game engine</b> 2D and 3D in HTML5, with Canvas, WebGL and WebGPU rendering.</li>
+          <li><b>Automatic play test</b> Every game is played by a script before it is called done.</li>
+          <li><b>11 ad networks</b> Google, Meta, AppLovin, Unity, TikTok, Mintegral and more, each from one command.</li>
+          <li><b>Own services behind it</b> A searchable library of about 2,650 low-poly assets and a build server in Docker.</li>
+        </ul>
+      </div>
+    </section>
 
-    loadScript(debug ? 'cocos2d-js.js' : 'cocos2d-js-min.9c01f.js', function () {
-      if (CC_PHYSICS_BUILTIN || CC_PHYSICS_CANNON) {
-        loadScript(debug ? 'physics.js' : 'physics-min.js', window.boot);
-      }
-      else {
-        window.boot();
-      }
-    });
-})();
-</script>
+    <section class="wrap section" id="experience">
+      <p class="eyebrow">Career</p>
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li class="reveal">
+          <time>May 2024 – Present</time>
+          <h3>SDE2 <span>· Noon E-commerce, Gurugram</span></h3>
+          <ul>
+            <li>Architected a custom 2D/3D HTML5 engine for mini-games and playable ads.</li>
+            <li>Shipped cross-platform mini-games that run smoothly on low- and high-end phones.</li>
+            <li>Built an AI-assisted workflow automating asset generation and coding tasks.</li>
+            <li>Integrated games into the Noon platform with custom SDKs, event tracking and analytics.</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <time>Dec 2022 – 2024</time>
+          <h3>Senior Game Developer <span>· Gamify Studios, Bengaluru</span></h3>
+          <ul>
+            <li>Developed, maintained and optimised slot games in Cocos Creator.</li>
+            <li>Created libraries that sped up development.</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <time>Nov 2020 – Aug 2022</time>
+          <h3>Game Developer <span>· MX Player, Gurugram</span></h3>
+          <ul>
+            <li>Built 2D and 3D games in Cocos Creator and integrated them into the MX app, with ads and analytics.</li>
+            <li>Ported a single-player game to multiplayer and built its server with Colyseus and Colyseus Arena.</li>
+            <li>Worked with designers and PMs on features to improve retention.</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <time>Nov 2017 – Oct 2020</time>
+          <h3>Senior Game Developer <span>· Merkur Gaming India, Noida</span></h3>
+          <ul>
+            <li>Developed slot games with Phaser and TypeScript.</li>
+            <li>Trained the team on Phaser, the in-house framework and performance optimisation.</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <time>Feb 2015 – Oct 2017</time>
+          <h3>Software Engineer <span>· Skilrock Technologies, Gurugram</span></h3>
+          <ul>
+            <li>Developed rummy, instant and lottery games with cocos2d-js for multiple clients.</li>
+          </ul>
+        </li>
+      </ol>
+      <p class="edu reveal"><b>B.Tech, Computer Science</b> · Manav Rachna International University, Faridabad · 2011 – 2015</p>
+    </section>
 
+    <section class="wrap section reveal" id="skills">
+      <p class="eyebrow">Toolbox</p>
+      <h2>Skills</h2>
+      <div class="grid two">
+        <div class="card">
+          <h3>Engines &amp; frameworks</h3>
+          <p class="chips"><span>Cocos Creator</span><span>Phaser</span><span>PixiJS</span><span>Three.js</span><span>Node.js</span><span>Custom HTML5 engine</span></p>
+        </div>
+        <div class="card">
+          <h3>Languages &amp; platforms</h3>
+          <p class="chips"><span>TypeScript</span><span>JavaScript</span><span>Java</span><span>C++</span><span>Python</span><span>HTML5</span><span>Native Android</span></p>
+        </div>
+        <div class="card">
+          <h3>Multiplayer &amp; tools</h3>
+          <p class="chips"><span>Colyseus</span><span>SmartFox2X</span><span>Docker</span><span>Git</span><span>JIRA</span><span>Android Studio</span><span>SDKBox</span><span>AdSense</span><span>Analytics</span></p>
+        </div>
+        <div class="card">
+          <h3>AI workflows</h3>
+          <p class="chips"><span>Claude</span><span>ChatGPT</span><span>OpenCode</span><span>Blender MCP</span><span>Generative image &amp; video</span><span>LLM API integration</span><span>Prompt &amp; context engineering</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section reveal" id="contact">
+      <div class="cta">
+        <h2>Let's build something fun.</h2>
+        <p>Hiring for a game, engine or multiplayer role? I'd love to hear about it.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:shashankchaursiya@gmail.com">Email me</a>
+          <button class="btn" id="copy" data-email="shashankchaursiya@gmail.com">Copy email</button>
+          <a class="btn" href="https://github.com/shashankAce" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">© <span id="year">2026</span> Shashank Chaurasia · New Delhi, India</footer>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>

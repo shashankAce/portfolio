@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Play · Shashank Chaurasia</title>
+  <meta name="theme-color" content="#0a0b14">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="player">
+  <header class="player-bar">
+    <a href="index.html#work">← All games</a>
+    <h1 id="title"></h1>
+    <button id="full">Full screen</button>
+  </header>
+  <main class="stage" id="stage"></main>
+  <p class="player-hint" id="hint"></p>
+
+  <script src="projects.js"></script>
+  <script>
+    // Only a game from the list opens; anything else goes back to the games.
+    const slug = new URLSearchParams(location.search).get("game");
+    const game = window.PROJECTS.find((p) => p.slug === slug);
+    if (!game) location.replace("index.html#work");
+    else {
+      document.title = game.title + " · Shashank Chaurasia";
+      document.getElementById("title").textContent = game.title;
+      document.getElementById("hint").textContent = game.controls + (game.credit ? " · " + game.credit : "");
+      const frame = document.createElement("iframe");
+      frame.src = "games/" + game.slug + "/index.html";
+      frame.title = game.title;
+      frame.allow = "autoplay; fullscreen";
+      if (game.portrait) frame.className = "portrait";
+      // Keys go to the game without a click first.
+      frame.addEventListener("load", () => frame.contentWindow.focus());
+      document.getElementById("stage").append(frame);
+      const full = document.getElementById("full");
+      if (!frame.requestFullscreen) full.hidden = true;
+      full.addEventListener("click", () => frame.requestFullscreen().then(() => frame.contentWindow.focus()).catch(() => {}));
+    }
+  </script>
+</body>
+</html>
