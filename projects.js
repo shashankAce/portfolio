@@ -10,6 +10,16 @@
 */
 window.PROJECTS = [
   {
+    slug: "track-dash",
+    madeWith: "Mini Game Kit",
+    title: "Track Dash",
+    category: "arcade",
+    description: "Endless runner on city train tracks. Swipe between the trains, jump, roll, run over the roofs and see how far you get.",
+    tags: ["3D", "Arcade", "Endless"],
+    controls: "Swipe, or use the arrow keys: left and right to change track, up to jump, down to roll.",
+    featured: true
+  },
+  {
     slug: "paper-fox",
     madeWith: "Mini Game Kit",
     title: "Paper Fox",
@@ -26,8 +36,7 @@ window.PROJECTS = [
     category: "simulation",
     description: "Run a small diner. The cook makes each dish and the waiter carries it over before the guest gives up and leaves.",
     tags: ["3D", "Simulation", "Time management"],
-    controls: "Tap or click the orders and guests.",
-    featured: true
+    controls: "Tap or click the orders and guests."
   },
   {
     slug: "crowd-rush",
@@ -36,8 +45,7 @@ window.PROJECTS = [
     category: "arcade",
     description: "Slide a running crowd through the better gates (+5, x2) and bring enough runners to beat the giant at the end.",
     tags: ["3D", "Arcade", "Hyper-casual"],
-    controls: "Drag left and right to steer the crowd.",
-    featured: true
+    controls: "Drag left and right to steer the crowd."
   },
   {
     slug: "farming-simulator",
@@ -47,8 +55,7 @@ window.PROJECTS = [
     description: "Harvest carrots, carry them to the juice machine, sell the juice, and use the money to grow the farm.",
     tags: ["3D", "Simulation", "Farming"],
     controls: "Drag to walk around, or use the arrow keys.",
-    portrait: true,
-    featured: true
+    portrait: true
   },
   {
     slug: "car-racing",
