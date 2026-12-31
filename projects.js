@@ -6,10 +6,12 @@
   controls  one line shown under the game on its play page
   portrait  true for a game made for an upright phone
   featured  true makes the card wide
+  madeWith  the badge: "Mini Game Kit", or "Mini Game Engine" for a game made with the engine but without the kit
 */
 window.PROJECTS = [
   {
     slug: "paper-fox",
+    madeWith: "Mini Game Kit",
     title: "Paper Fox",
     category: "arcade",
     description: "Side scroller in a folded-paper forest. Outrun a rolling paper ball and bring the fox home. Every model is drawn by code.",
@@ -19,6 +21,7 @@ window.PROJECTS = [
   },
   {
     slug: "diner-rush",
+    madeWith: "Mini Game Kit",
     title: "Diner Rush",
     category: "simulation",
     description: "Run a small diner. The cook makes each dish and the waiter carries it over before the guest gives up and leaves.",
@@ -28,6 +31,7 @@ window.PROJECTS = [
   },
   {
     slug: "crowd-rush",
+    madeWith: "Mini Game Kit",
     title: "Crowd Rush",
     category: "arcade",
     description: "Slide a running crowd through the better gates (+5, x2) and bring enough runners to beat the giant at the end.",
@@ -36,16 +40,19 @@ window.PROJECTS = [
     featured: true
   },
   {
-    slug: "juice-farm",
-    title: "Juice Farm",
+    slug: "farming-simulator",
+    madeWith: "Mini Game Engine",
+    title: "Farming Simulator 3D",
     category: "simulation",
-    description: "Harvest crops, turn them into juice, sell it, and use the money to open more juice stands.",
+    description: "Harvest carrots, carry them to the juice machine, sell the juice, and use the money to grow the farm.",
     tags: ["3D", "Simulation", "Farming"],
-    controls: "Drag to walk the farmer around.",
+    controls: "Drag to walk around, or use the arrow keys.",
+    portrait: true,
     featured: true
   },
   {
     slug: "car-racing",
+    madeWith: "Mini Game Engine",
     title: "Highway Racer",
     category: "racing",
     description: "Endless drive through traffic. Cut past cars for bonus points and keep going before the fuel runs out.",
@@ -63,6 +70,7 @@ window.PROJECTS = [
   },
   {
     slug: "mug-toss",
+    madeWith: "Mini Game Engine",
     title: "Mug Toss",
     category: "arcade",
     description: "Physics throwing game in a coffee shop: land four of five mugs in the bin.",

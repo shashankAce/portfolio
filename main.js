@@ -24,6 +24,7 @@
     img.height = 540;
     img.loading = "lazy";
     thumb.append(img);
+    if (p.madeWith) thumb.append(el("span", "badge", "Made with " + p.madeWith));
 
     const tags = el("div", "chips");
     p.tags.forEach((t) => tags.append(el("span", "", t)));

@@ -28,6 +28,12 @@
       document.title = game.title + " · Shashank Chaurasia";
       document.getElementById("title").textContent = game.title;
       document.getElementById("hint").textContent = game.controls + (game.credit ? " · " + game.credit : "");
+      if (game.madeWith) {
+        const made = document.createElement("a");
+        made.href = "kit.html";
+        made.textContent = "Made with " + game.madeWith;
+        document.getElementById("hint").append(" · ", made);
+      }
       const frame = document.createElement("iframe");
       frame.src = "games/" + game.slug + "/index.html";
       frame.title = game.title;
